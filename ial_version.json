@@ -1,7 +1,7 @@
 {
 "IALrepo":"https://github.com/SebastienRietteMTO/IAL.git",
 "IALcommit":"7cbcd4938ff47b3119fb314170a24d2b4120b152",
-"cycle":"50t2",
+"cycle":"50t2_tot3.06",
 "testing": {
             "small_3D":"cd501cd",
             "small_3D_alt1":"cd501cd",
